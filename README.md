@@ -236,36 +236,22 @@ An experimental augmented reality application featuring interactive cat-themed e
 
 ---
 
-<!-- ==================== CONNECT ==================== -->
+<!-- ==================== SOCIAL MEDIA ==================== -->
 
 <h2 align="center">🌐 LET'S CONNECT | CONECTEMOS</h2>
 
 <div align="center">
 
-<a href="https://github.com/Lassan-v">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
-</a>
+<a href="[https://github.com/Lassan-v](https://github.com/Lassan-v)"> <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> </a> <a href="[https://www.linkedin.com/in/valeria-andrea-lastre-sanguino/](https://www.linkedin.com/in/valeria-andrea-lastre-sanguino/)"> <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> </a> <a href="[https://www.instagram.com/v.lassan/](https://www.instagram.com/v.lassan/)"> <img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> </a> <a href="[https://wa.me/573223759784?text=%C2%A1Hola%21%20Soy%20%5F%5F%5F%20desde%20github%2C%20me%20interes%C3%B3%20tu%20perfil%20%E2%9C%A8](https://wa.me/573223759784?text=%C2%A1Hola%21%20Soy%20%5F%5F%5F%20desde%20github%2C%20me%20interes%C3%B3%20tu%20perfil%20%E2%9C%A8)"> <img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" /> </a>
 
-<!-- Add your LinkedIn and portfolio links here when ready. -->
+<br/> <br/>
 
-<!--
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" />
-</a>
-
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-B026FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" />
-</a>
--->
-
-<br/><br/>
-
-**🇪🇸 Siempre aprendiendo, creando y construyendo.**
+**🇨🇴 Siempre aprendiendo, creando y construyendo.**
 
 **🇬🇧 Always learning, creating and building.**
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00D4FF,50:B026FF,100:6A00F5&amp;height=120&amp;section=footer" />
+<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50\:B026FF,100:6A00F5&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D4FF,50\:B026FF,100:6A00F5\&height=120\&section=footer)" />
 
 </div>
